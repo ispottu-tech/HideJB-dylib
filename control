@@ -1,0 +1,9 @@
+Package: com.hidejb.tweak
+Name: HideJB
+Depends: mobilesubstrate
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Advanced jailbreak hiding tweak with floating control panel. Bypasses all known jailbreak detection methods including file checks, URL schemes, dylib detection, sandbox checks, and more.
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
